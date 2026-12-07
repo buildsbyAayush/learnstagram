@@ -27,7 +27,11 @@ It brings together multiple open knowledge repositories in one place and present
 There are no proprietary API keys or subscriptions, no content creators to follow, no algorithm-driven entertainment feed, and no need to decide what to learn next. Just open knowledge, one swipe at a time.
 
 ---
-
+<p align="center">
+  <a href="https://github.com/buildsbyAayush/learnstagram/releases/tag/v1.0.0">
+    <img src="https://img.shields.io/badge/Download-APK%20v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Learnstagram APK"/>
+  </a>
+</p>
 ## Table of contents
 
 - [Screenshots](#screenshots)
