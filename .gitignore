@@ -1,0 +1,17 @@
+.gradle/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+.cxx/
+.externalNativeBuild/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+public/assets/aistudio/

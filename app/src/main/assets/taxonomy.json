@@ -1,0 +1,1041 @@
+{
+  "content_types": [
+    { "id": "concept", "label": "Concept", "modifiers": ["concept", "overview", "mechanism"] },
+    { "id": "process", "label": "Process", "modifiers": ["process", "cycle", "mechanism"] },
+    { "id": "algorithm", "label": "Algorithm", "modifiers": ["algorithm", "heuristic", "method"] },
+    { "id": "definition", "label": "Word & Definition", "modifiers": ["etymology", "definition", "terminology"] },
+    { "id": "theory", "label": "Theory", "modifiers": ["theory", "hypothesis", "model"] },
+    { "id": "law", "label": "Law & Principle", "modifiers": ["law", "principle", "effect"] },
+    { "id": "experiment", "label": "Experiment", "modifiers": ["experiment", "study", "observation"] },
+    { "id": "paradox", "label": "Paradox", "modifiers": ["paradox", "dilemma", "thought experiment"] },
+    { "id": "discovery", "label": "Discovery", "modifiers": ["discovery", "breakthrough", "finding"] },
+    { "id": "invention", "label": "Invention", "modifiers": ["invention", "device", "instrument"] },
+    { "id": "phenomenon", "label": "Phenomenon", "modifiers": ["phenomenon", "effect", "anomaly"] },
+    { "id": "historical_event", "label": "Historical Event", "modifiers": ["treaty", "expedition", "revolution"] },
+    { "id": "civilization", "label": "Civilization", "modifiers": ["civilization", "dynasty", "empire"] },
+    { "id": "artifact", "label": "Artifact", "modifiers": ["artifact", "manuscript", "relic"] },
+    { "id": "species", "label": "Species", "modifiers": ["species", "organism", "adaptation"] },
+    { "id": "space_object", "label": "Space & Mission", "modifiers": ["nebula", "exoplanet", "spacecraft"] },
+    { "id": "artwork", "label": "Artwork & Style", "modifiers": ["painting", "sculpture", "architecture"] },
+    { "id": "place", "label": "Place & Landmark", "modifiers": ["landmark", "formation", "site"] },
+    { "id": "research_paper", "label": "Research", "modifiers": ["research", "analysis", "evidence"] }
+  ],
+  "word_bank": [
+    { "word": "eutrophication", "categoryId": "environment", "field": "Water Resources", "imageHint": "algal bloom lake water" },
+    { "word": "petrichor", "categoryId": "everyday", "field": "Everyday Chemistry", "imageHint": "rain drops soil" },
+    { "word": "serendipity", "categoryId": "language", "field": "Etymology", "imageHint": "compass discovery map" },
+    { "word": "entropy", "categoryId": "science", "field": "Thermodynamics", "imageHint": "ice melting water" },
+    { "word": "apophenia", "categoryId": "psychology", "field": "Perception", "imageHint": "clouds pareidolia sky" },
+    { "word": "albedo", "categoryId": "environment", "field": "Climate Science", "imageHint": "glacier snow sunlight" },
+    { "word": "autophagy", "categoryId": "health", "field": "Human Biology", "imageHint": "biological cell microscope" },
+    { "word": "chiaroscuro", "categoryId": "art", "field": "Art Techniques", "imageHint": "Rembrandt painting light shadow" },
+    { "word": "heuristic", "categoryId": "technology", "field": "Algorithms", "imageHint": "maze pathfinding geometry" },
+    { "word": "dialectic", "categoryId": "philosophy", "field": "Logic", "imageHint": "Socrates Athens philosophy" },
+    { "word": "palimpsest", "categoryId": "archaeology", "field": "Ancient Manuscripts", "imageHint": "ancient parchment manuscript" },
+    { "word": "symbiosis", "categoryId": "nature", "field": "Symbiotic Relationships", "imageHint": "clownfish sea anemone" },
+    { "word": "synesthesia", "categoryId": "psychology", "field": "Perception", "imageHint": "prism rainbow light" },
+    { "word": "anachronism", "categoryId": "history", "field": "Historical Discoveries", "imageHint": "antique pocket watch" },
+    { "word": "bioluminescence", "categoryId": "nature", "field": "Marine Animals", "imageHint": "bioluminescent jellyfish" },
+    { "word": "tessellation", "categoryId": "mathematical", "field": "Geometry", "imageHint": "honeycomb geometric pattern" },
+    { "word": "zeitgeist", "categoryId": "society", "field": "Social Change", "imageHint": "vintage clock city" },
+    { "word": "epistemology", "categoryId": "philosophy", "field": "Epistemology", "imageHint": "ancient library books" },
+    { "word": "osmosis", "categoryId": "science", "field": "Chemistry", "imageHint": "water droplets leaf" },
+    { "word": "soliloquy", "categoryId": "literature", "field": "Drama", "imageHint": "ancient amphitheatre stage" },
+    { "word": "catenary", "categoryId": "architecture", "field": "Engineering", "imageHint": "suspension bridge arch" },
+    { "word": "perihelion", "categoryId": "space", "field": "Solar System", "imageHint": "sun earth orbit" },
+    { "word": "vernacular", "categoryId": "language", "field": "Dialects", "imageHint": "traditional stone architecture" },
+    { "word": "paradigm", "categoryId": "science", "field": "Scientific Methods", "imageHint": "telescope observatory night" }
+  ],
+  "seed_topics": [
+    { "title": "Eutrophication", "categoryIds": ["environment", "nature"], "field": "Water Resources", "contentType": "process" },
+    { "title": "Nitrogen cycle", "categoryIds": ["environment", "science"], "field": "Ecology", "contentType": "process" },
+    { "title": "Thermohaline circulation", "categoryIds": ["environment", "geography"], "field": "Oceans", "contentType": "process" },
+    { "title": "Ocean acidification", "categoryIds": ["environment"], "field": "Climate Science", "contentType": "process" },
+    { "title": "Biomagnification", "categoryIds": ["environment", "nature"], "field": "Pollution", "contentType": "process" },
+    { "title": "Phytoremediation", "categoryIds": ["environment", "advanced_biology"], "field": "Environmental Conservation", "contentType": "process" },
+    { "title": "Urban heat island", "categoryIds": ["environment", "geography"], "field": "Climate Change", "contentType": "phenomenon" },
+    { "title": "Albedo feedback", "categoryIds": ["environment", "science"], "field": "Climate Science", "contentType": "phenomenon" },
+
+    { "title": "Double-slit experiment", "categoryIds": ["science", "physics"], "field": "Quantum Mechanics", "contentType": "experiment" },
+    { "title": "Noether's theorem", "categoryIds": ["science", "mathematical"], "field": "Physics", "contentType": "law" },
+    { "title": "Haber process", "categoryIds": ["science", "engineering", "food"], "field": "Chemistry", "contentType": "process" },
+    { "title": "CRISPR gene editing", "categoryIds": ["science", "health", "advanced_biology"], "field": "Genetics", "contentType": "discovery" },
+    { "title": "Endosymbiosis", "categoryIds": ["science", "advanced_biology"], "field": "Evolution", "contentType": "theory" },
+    { "title": "Foucault pendulum", "categoryIds": ["science", "everyday"], "field": "Scientific Instruments", "contentType": "experiment" },
+    { "title": "Sonoluminescence", "categoryIds": ["science", "mysteries"], "field": "Acoustics", "contentType": "phenomenon" },
+    { "title": "Leidenfrost effect", "categoryIds": ["science", "everyday"], "field": "Thermodynamics", "contentType": "phenomenon" },
+    { "title": "Piezo-electricity", "categoryIds": ["science", "engineering"], "field": "Materials Science", "contentType": "phenomenon" },
+    { "title": "Miller–Urey experiment", "categoryIds": ["science", "advanced_biology"], "field": "Origin of life", "contentType": "experiment" },
+
+    { "title": "Dijkstra's algorithm", "categoryIds": ["technology", "mathematical", "formal_sciences"], "field": "Algorithms", "contentType": "algorithm" },
+    { "title": "Fast Fourier transform", "categoryIds": ["technology", "mathematical", "music"], "field": "Algorithms", "contentType": "algorithm" },
+    { "title": "Diffie–Hellman key exchange", "categoryIds": ["technology", "formal_sciences"], "field": "Cryptography", "contentType": "algorithm" },
+    { "title": "Bloom filter", "categoryIds": ["technology", "formal_sciences"], "field": "Data Structures", "contentType": "algorithm" },
+    { "title": "Byzantine fault", "categoryIds": ["technology", "formal_sciences"], "field": "Computer Networks", "contentType": "concept" },
+    { "title": "Huffman coding", "categoryIds": ["technology", "communication_media"], "field": "Algorithms", "contentType": "algorithm" },
+    { "title": "PageRank", "categoryIds": ["technology", "information_science"], "field": "Algorithms", "contentType": "algorithm" },
+    { "title": "Boids", "categoryIds": ["technology", "nature"], "field": "Artificial Intelligence", "contentType": "algorithm" },
+    { "title": "Photolithography", "categoryIds": ["technology", "engineering"], "field": "Semiconductors", "contentType": "process" },
+    { "title": "Jacquard machine", "categoryIds": ["technology", "history", "crafts_fashion"], "field": "Famous Inventions", "contentType": "invention" },
+
+    { "title": "Fermi paradox", "categoryIds": ["space", "mysteries", "philosophy"], "field": "Extraterrestrial Life Research", "contentType": "paradox" },
+    { "title": "Lagrange point", "categoryIds": ["space", "science"], "field": "Space Exploration", "contentType": "concept" },
+    { "title": "Roche limit", "categoryIds": ["space", "science"], "field": "Cosmic Phenomena", "contentType": "law" },
+    { "title": "Voyager Golden Record", "categoryIds": ["space", "culture"], "field": "Space Missions", "contentType": "artifact" },
+    { "title": "Gravitational lensing", "categoryIds": ["space", "science"], "field": "Astrophysics", "contentType": "phenomenon" },
+    { "title": "Kessler syndrome", "categoryIds": ["space", "future"], "field": "Satellites", "contentType": "phenomenon" },
+    { "title": "Cosmic microwave background", "categoryIds": ["space", "science"], "field": "Cosmology", "contentType": "discovery" },
+
+    { "title": "Antikythera mechanism", "categoryIds": ["archaeology", "history", "technology", "mysteries"], "field": "Ancient Artifacts", "contentType": "artifact" },
+    { "title": "Indus Valley Civilization", "categoryIds": ["history", "archaeology", "area_studies"], "field": "Ancient Civilizations", "contentType": "civilization" },
+    { "title": "Columbian exchange", "categoryIds": ["history", "food", "geography"], "field": "Historical Discoveries", "contentType": "historical_event" },
+    { "title": "Year Without a Summer", "categoryIds": ["history", "environment"], "field": "Unusual Historical Events", "contentType": "historical_event" },
+    { "title": "Rosetta Stone", "categoryIds": ["history", "archaeology", "language"], "field": "Ancient Inscriptions", "contentType": "artifact" },
+    { "title": "Treaty of Tordesillas", "categoryIds": ["history", "law", "politics"], "field": "Historical Treaties", "contentType": "historical_event" },
+    { "title": "Late Bronze Age collapse", "categoryIds": ["history", "archaeology"], "field": "Ancient History", "contentType": "historical_event" },
+    { "title": "Gobekli Tepe", "categoryIds": ["archaeology", "architecture"], "field": "Prehistoric Archaeology", "contentType": "place" },
+
+    { "title": "Ship of Theseus", "categoryIds": ["philosophy", "mysteries"], "field": "Thought Experiments", "contentType": "paradox" },
+    { "title": "Prisoner's dilemma", "categoryIds": ["philosophy", "economics", "mathematical"], "field": "Game Theory", "contentType": "paradox" },
+    { "title": "Chinese room", "categoryIds": ["philosophy", "technology"], "field": "Philosophy of Mind", "contentType": "experiment" },
+    { "title": "Veil of ignorance", "categoryIds": ["philosophy", "politics", "law"], "field": "Political Philosophy", "contentType": "concept" },
+    { "title": "Occam's razor", "categoryIds": ["philosophy", "mythbusters"], "field": "Logic", "contentType": "law" },
+    { "title": "Baader–Meinhof phenomenon", "categoryIds": ["psychology", "everyday"], "field": "Cognitive Biases", "contentType": "phenomenon" },
+    { "title": "Dunning–Kruger effect", "categoryIds": ["psychology", "mythbusters"], "field": "Cognitive Biases", "contentType": "phenomenon" },
+    { "title": "Zeigarnik effect", "categoryIds": ["psychology", "education"], "field": "Memory", "contentType": "phenomenon" },
+    { "title": "Stanford marshmallow experiment", "categoryIds": ["psychology"], "field": "Psychological Experiments", "contentType": "experiment" },
+
+    { "title": "Crown shyness", "categoryIds": ["nature", "environment"], "field": "Trees", "contentType": "phenomenon" },
+    { "title": "Mycorrhizal network", "categoryIds": ["nature", "environment"], "field": "Fungi", "contentType": "process" },
+    { "title": "Tardigrade", "categoryIds": ["nature", "advanced_biology"], "field": "Extreme Nature", "contentType": "species" },
+    { "title": "Axolotl", "categoryIds": ["nature", "zoological_specialties"], "field": "Amphibians", "contentType": "species" },
+    { "title": "Mantis shrimp", "categoryIds": ["nature", "zoological_specialties"], "field": "Marine Animals", "contentType": "species" },
+    { "title": "Murmuration", "categoryIds": ["nature", "zoological_specialties"], "field": "Animal Behaviour", "contentType": "phenomenon" },
+
+    { "title": "Gödel's incompleteness theorems", "categoryIds": ["mathematical", "formal_sciences", "philosophy"], "field": "Mathematical Logic", "contentType": "law" },
+    { "title": "Monty Hall problem", "categoryIds": ["mathematical", "everyday"], "field": "Probability", "contentType": "paradox" },
+    { "title": "Benford's law", "categoryIds": ["mathematical", "economics", "criminal_justice"], "field": "Statistics", "contentType": "law" },
+    { "title": "Braess's paradox", "categoryIds": ["mathematical", "transport", "transport_logistics"], "field": "Game Theory", "contentType": "paradox" },
+    { "title": "Fibonacci sequence", "categoryIds": ["mathematical", "nature"], "field": "Mathematical Patterns", "contentType": "concept" },
+
+    { "title": "Maillard reaction", "categoryIds": ["food", "culinary_arts", "everyday"], "field": "Food Chemistry", "contentType": "process" },
+    { "title": "Pagoda", "categoryIds": ["architecture", "culture", "religion"], "field": "Nepali Architecture", "contentType": "artwork" },
+    { "title": "Pashupatinath Temple", "categoryIds": ["architecture", "culture", "area_studies"], "field": "Nepali Architecture", "contentType": "place" },
+    { "title": "Gresham's law", "categoryIds": ["economics", "advanced_economics"], "field": "Economic Theories", "contentType": "law" },
+    { "title": "Goodhart's law", "categoryIds": ["economics", "business_management", "public_policy"], "field": "Decision Science", "contentType": "law" },
+    { "title": "Tragedy of the commons", "categoryIds": ["economics", "environment", "society"], "field": "Ecological Economics", "contentType": "concept" },
+    { "title": "Herd immunity", "categoryIds": ["health", "advanced_medicine"], "field": "Epidemiology", "contentType": "process" },
+    { "title": "Neuroplasticity", "categoryIds": ["health", "psychology"], "field": "Neurology", "contentType": "process" },
+    { "title": "Kintsugi", "categoryIds": ["art", "crafts_fashion", "culture"], "field": "Ceramics", "contentType": "artwork" },
+    { "title": "Chiaroscuro", "categoryIds": ["art", "film"], "field": "Painting", "contentType": "artwork" },
+    { "title": "Polyphony", "categoryIds": ["music", "performing_arts"], "field": "Music Theory", "contentType": "concept" },
+    { "title": "Kuleshov effect", "categoryIds": ["film", "communication_media"], "field": "Film Editing", "contentType": "experiment" }
+  ],
+  "categories": [
+    {
+      "id": "science",
+      "name": "Science & Scientific Discoveries",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Physics", "Chemistry", "Biology", "Mathematics", "Astronomy", "Astrophysics", "Cosmology",
+        "Quantum Mechanics", "Nuclear Science", "Particle Physics", "Thermodynamics", "Optics",
+        "Acoustics", "Electromagnetism", "Scientific Theories", "Scientific Laws", "Scientific Experiments",
+        "Scientific Discoveries", "Scientific Instruments", "Scientific Methods", "Materials Science",
+        "Nanotechnology", "Earth Science", "Geology", "Meteorology", "Oceanography", "Seismology",
+        "Volcanology", "Paleontology", "Ecology", "Genetics", "Microbiology", "Molecular Biology",
+        "Neuroscience", "Evolution", "Biotechnology", "Famous Scientists", "Unsolved Scientific Questions"
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space & Astronomy",
+      "isPrimary": true,
+      "preferredSources": ["NASA", "WIKIPEDIA", "WIKIDATA", "OPENALEX"],
+      "fields": [
+        "Planets", "Moons", "Stars", "Galaxies", "Nebulae", "Black Holes", "Supernovae", "Asteroids",
+        "Comets", "Exoplanets", "Constellations", "Solar System", "Space Exploration", "Space Missions",
+        "Space Telescopes", "Satellites", "Rockets", "Astronauts", "Space Agencies", "Cosmic Phenomena",
+        "Meteor Showers", "Dark Matter", "Dark Energy", "Extraterrestrial Life Research",
+        "Space Technology", "History of Astronomy"
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology & Inventions",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Artificial Intelligence", "Machine Learning", "Robotics", "Computer Science", "Computing",
+        "Programming Languages", "Algorithms", "Data Structures", "Operating Systems", "Computer Networks",
+        "Cybersecurity", "Internet", "Web Technologies", "Mobile Technology", "Semiconductors",
+        "Microprocessors", "Electronics", "Telecommunications", "Quantum Computing", "Virtual Reality",
+        "Augmented Reality", "Blockchain", "Cryptography", "3D Printing", "Automation", "Drones",
+        "Transportation Technology", "Medical Technology", "Energy Technology", "Famous Inventions",
+        "Inventors", "Technological History", "Future Technologies"
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering & Applied Sciences",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA", "OPENALEX"],
+      "fields": [
+        "Civil Engineering", "Mechanical Engineering", "Electrical Engineering", "Electronics Engineering",
+        "Computer Engineering", "Software Engineering", "Chemical Engineering", "Aerospace Engineering",
+        "Automotive Engineering", "Biomedical Engineering", "Environmental Engineering", "Industrial Engineering",
+        "Structural Engineering", "Robotics Engineering", "Mechatronics", "Materials Engineering",
+        "Mining Engineering", "Petroleum Engineering", "Agricultural Engineering", "Transportation Engineering",
+        "Hydraulic Engineering", "Architecture Engineering", "Control Systems", "Engineering Structures",
+        "Machines and Mechanisms", "Engineering Innovations", "Famous Engineers"
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Nature & Wildlife",
+      "isPrimary": true,
+      "preferredSources": ["GBIF", "WIKIPEDIA", "WIKIDATA", "WIKTIONARY"],
+      "fields": [
+        "Mammals", "Birds", "Reptiles", "Amphibians", "Fish", "Insects", "Arachnids", "Marine Animals",
+        "Molluscs", "Crustaceans", "Dinosaurs", "Extinct Animals", "Plants", "Trees", "Flowers",
+        "Fungi", "Mushrooms", "Microorganisms", "Endangered Species", "Rare Species", "Animal Behaviour",
+        "Animal Intelligence", "Animal Adaptations", "Animal Migration", "Habitats", "Rainforests",
+        "Grasslands", "Deserts", "Wetlands", "Coral Reefs", "Forests", "Mountains", "Rivers",
+        "Lakes", "Oceans", "Ecosystems", "Biodiversity", "Conservation", "Natural Wonders",
+        "Extreme Nature", "Symbiotic Relationships"
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "Geography & Earth",
+      "isPrimary": true,
+      "preferredSources": ["WIKIVOYAGE", "WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Countries", "Capitals", "Cities", "Villages", "Continents", "Regions", "Islands",
+        "Mountains", "Mountain Ranges", "Rivers", "Lakes", "Waterfalls", "Oceans and Seas",
+        "Deserts", "Valleys", "Plateaus", "Glaciers", "Volcanoes", "Caves", "Geological Formations",
+        "National Parks", "Natural Landmarks", "Human Geography", "Physical Geography", "Political Geography",
+        "Cartography", "Maps", "Climate Zones", "Population Geography", "Borders and Territories",
+        "Geographical Mysteries", "Extreme Locations"
+      ]
+    },
+    {
+      "id": "history",
+      "name": "History & Civilizations",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA", "THE_MET"],
+      "fields": [
+        "Ancient History", "Medieval History", "Modern History", "Contemporary History", "Ancient Civilizations",
+        "Indus Valley Civilization", "Mesopotamia", "Ancient Egypt", "Ancient Greece", "Roman Empire",
+        "Chinese Dynasties", "Maya Civilization", "Aztec Civilization", "Inca Civilization",
+        "South Asian History", "Nepalese History", "World Wars", "Historical Battles", "Wars and Conflicts",
+        "Revolutions", "Independence Movements", "Political Movements", "Empires and Kingdoms",
+        "Historical Treaties", "Historical Personalities", "Explorers", "Historical Discoveries",
+        "Archaeology", "Ancient Artifacts", "Historical Documents", "History of Science",
+        "History of Technology", "History of Religion", "Maritime History", "Economic History",
+        "Social History", "Forgotten History", "Unusual Historical Events"
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "Culture & Traditions",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIVOYAGE", "THE_MET", "WIKIDATA"],
+      "fields": [
+        "World Cultures", "Nepali Culture", "South Asian Culture", "Indigenous Cultures", "Cultural Traditions",
+        "Festivals", "Celebrations", "Rituals and Customs", "Traditional Clothing", "Traditional Food",
+        "Traditional Music", "Folk Music", "Folk Dance", "Traditional Crafts", "Folklore",
+        "Myths and Legends", "Oral Traditions", "Cultural Heritage", "Intangible Heritage",
+        "UNESCO Heritage", "Tribes and Communities", "Cultural Symbols", "Cultural Exchange",
+        "Social Customs", "Cultural Architecture", "Indigenous Knowledge", "World Heritage Sites"
+      ]
+    },
+    {
+      "id": "art",
+      "name": "Art & Visual Culture",
+      "isPrimary": true,
+      "preferredSources": ["THE_MET", "WIKIPEDIA", "WIKIDATA", "WIKTIONARY"],
+      "fields": [
+        "Painting", "Sculpture", "Drawing", "Photography", "Digital Art", "Illustration", "Printmaking",
+        "Street Art", "Graffiti", "Installation Art", "Conceptual Art", "Abstract Art", "Modern Art",
+        "Contemporary Art", "Classical Art", "Renaissance Art", "Asian Art", "Nepali Art",
+        "Islamic Art", "African Art", "Art Movements", "Famous Artists", "Famous Paintings",
+        "Art History", "Art Techniques", "Museums", "Art Galleries", "Sculptors", "Design Movements",
+        "Typography", "Visual Communication"
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "Architecture & Design",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIVOYAGE", "THE_MET", "WIKIDATA"],
+      "fields": [
+        "Ancient Architecture", "Modern Architecture", "Contemporary Architecture", "Traditional Architecture",
+        "Nepali Architecture", "Islamic Architecture", "Gothic Architecture", "Roman Architecture",
+        "Greek Architecture", "Buddhist Architecture", "Hindu Architecture", "Temple Architecture",
+        "Bridges", "Skyscrapers", "Monuments", "Palaces", "Castles", "Historic Buildings", "Urban Design",
+        "Interior Design", "Landscape Architecture", "Industrial Design", "Product Design",
+        "Furniture Design", "Sustainable Architecture", "Architectural Movements", "Famous Architects"
+      ]
+    },
+    {
+      "id": "philosophy",
+      "name": "Philosophy & Ideas",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKTIONARY", "WIKIDATA", "OPENALEX"],
+      "fields": [
+        "Western Philosophy", "Eastern Philosophy", "Indian Philosophy", "Nepali Philosophy",
+        "Greek Philosophy", "Ethics", "Logic", "Metaphysics", "Epistemology", "Political Philosophy",
+        "Philosophy of Science", "Philosophy of Mind", "Existentialism", "Stoicism", "Nihilism",
+        "Humanism", "Rationalism", "Empiricism", "Consciousness", "Free Will", "Reality",
+        "Knowledge", "Truth", "Morality", "Aesthetics", "Famous Philosophers", "Thought Experiments",
+        "Paradoxes", "Schools of Thought"
+      ]
+    },
+    {
+      "id": "psychology",
+      "name": "Psychology & Human Behaviour",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Cognitive Psychology", "Social Psychology", "Developmental Psychology", "Behavioural Psychology",
+        "Personality Psychology", "Evolutionary Psychology", "Educational Psychology", "Neuropsychology",
+        "Perception", "Memory", "Learning", "Attention", "Decision Making", "Human Emotions",
+        "Motivation", "Habits", "Human Behaviour", "Social Behaviour", "Dreams", "Intelligence",
+        "Creativity", "Consciousness", "Psychological Experiments", "Famous Psychologists", "Psychological Theories"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health & Medicine",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Human Anatomy", "Human Physiology", "Human Biology", "Medical Science", "Medical Discoveries",
+        "Medical History", "Diseases and Conditions", "Infectious Diseases", "Genetics and Medicine",
+        "Immunology", "Pharmacology", "Microbiology and Medicine", "Neurology", "Cardiology",
+        "Oncology", "Surgery", "Public Health", "Epidemiology", "Nutrition Science",
+        "Human Development", "Reproductive Biology", "Medical Imaging", "Medical Devices",
+        "Vaccines", "Medical Research", "Healthcare Systems", "First Aid Science", "Famous Medical Researchers"
+      ]
+    },
+    {
+      "id": "society",
+      "name": "Society & Social Sciences",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Sociology", "Anthropology", "Human Communities", "Social Structures", "Social Institutions",
+        "Family and Society", "Demographics", "Population Studies", "Migration", "Urbanization",
+        "Education Systems", "Social Movements", "Human Rights", "Gender and Society",
+        "Social Inequality", "Poverty", "Globalization", "Cultural Anthropology", "Political Sociology",
+        "Social Change", "Community Development", "Indigenous Communities", "Social Research", "Famous Social Scientists"
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "Politics & Governance",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Political Science", "Democracy", "Government Systems", "Constitutions", "Political Ideologies",
+        "Political Parties", "Elections", "Parliamentary Systems", "Presidential Systems", "Monarchy",
+        "Federalism", "Diplomacy", "International Relations", "Geopolitics", "Public Policy",
+        "Public Administration", "Political Movements", "Revolutions", "International Organizations",
+        "United Nations", "Political History", "Political Thinkers", "Governance", "Local Government",
+        "Nepalese Politics", "Political Geography"
+      ]
+    },
+    {
+      "id": "economics",
+      "name": "Economics & Business",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Microeconomics", "Macroeconomics", "Development Economics", "Behavioural Economics",
+        "International Economics", "Public Economics", "Economic History", "Economic Systems",
+        "Banking", "Finance", "Financial Markets", "Money and Currency", "Inflation", "Trade",
+        "Global Economy", "Business Studies", "Entrepreneurship", "Startups", "Management",
+        "Marketing", "Accounting", "Business History", "Famous Economists", "Economic Theories",
+        "Economic Crises", "Cryptocurrency and Economics", "Development and Poverty"
+      ]
+    },
+    {
+      "id": "law",
+      "name": "Law & Justice",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKTIONARY"],
+      "fields": [
+        "Constitutional Law", "Criminal Law", "Civil Law", "International Law", "Human Rights Law",
+        "Environmental Law", "Business Law", "Intellectual Property", "Cyber Law", "Legal History",
+        "Judicial Systems", "Courts", "Legal Philosophy", "Famous Legal Cases", "Legal Documents",
+        "Treaties and Conventions", "Justice Systems", "Law and Society"
+      ]
+    },
+    {
+      "id": "religion",
+      "name": "Religion, Mythology & Belief",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "THE_MET", "WIKIDATA"],
+      "fields": [
+        "World Religions", "Hinduism", "Buddhism", "Jainism", "Sikhism", "Christianity", "Islam",
+        "Judaism", "Taoism", "Shinto", "Indigenous Religions", "Religious History", "Religious Texts",
+        "Mythology", "Greek Mythology", "Roman Mythology", "Norse Mythology", "Egyptian Mythology",
+        "Hindu Mythology", "Buddhist Stories", "Folklore and Legends", "Spiritual Traditions",
+        "Religious Philosophy", "Sacred Architecture", "Religious Art", "Rituals and Ceremonies", "Comparative Religion"
+      ]
+    },
+    {
+      "id": "literature",
+      "name": "Literature & Storytelling",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKTIONARY", "WIKIDATA"],
+      "fields": [
+        "World Literature", "Nepali Literature", "South Asian Literature", "Poetry", "Novels",
+        "Short Stories", "Drama", "Classical Literature", "Modern Literature", "Fiction", "Nonfiction",
+        "Science Fiction", "Fantasy Literature", "Mystery Literature", "Folktales", "Fables",
+        "Epic Poetry", "Literary Movements", "Famous Writers", "Famous Poets", "Famous Books",
+        "Literary Characters", "Literary History", "Storytelling Traditions", "Literary Criticism"
+      ]
+    },
+    {
+      "id": "language",
+      "name": "Languages & Linguistics",
+      "isPrimary": true,
+      "preferredSources": ["WIKTIONARY", "WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "World Languages", "Nepali Language", "Sanskrit", "English Language", "Linguistics",
+        "Historical Linguistics", "Phonetics", "Phonology", "Grammar", "Syntax", "Semantics",
+        "Etymology", "Writing Systems", "Ancient Scripts", "Sign Languages", "Endangered Languages",
+        "Language Families", "Language Evolution", "Translation", "Dialects", "Multilingualism", "Famous Linguists"
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music & Sound",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "THE_MET", "WIKTIONARY"],
+      "fields": [
+        "Classical Music", "Western Music", "Indian Classical Music", "Nepali Music", "Folk Music",
+        "World Music", "Jazz", "Rock Music", "Pop Music", "Electronic Music", "Music Theory",
+        "Musical Instruments", "Composers", "Singers", "Music History", "Music Genres",
+        "Sound Engineering", "Acoustics", "Music Technology", "Traditional Instruments",
+        "Famous Compositions", "Music Movements"
+      ]
+    },
+    {
+      "id": "film",
+      "name": "Film, Television & Media",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Cinema History", "World Cinema", "Nepali Cinema", "Documentary Films", "Animation",
+        "Film Directors", "Actors", "Screenwriting", "Cinematography", "Film Editing",
+        "Visual Effects", "Film Genres", "Film Movements", "Television History", "Media Studies",
+        "Journalism", "Photography History", "Broadcasting", "Digital Media", "Famous Films", "Film Technology"
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Games",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Football", "Cricket", "Basketball", "Tennis", "Badminton", "Volleyball", "Table Tennis",
+        "Chess", "Athletics", "Swimming", "Gymnastics", "Boxing", "Wrestling", "Martial Arts",
+        "Mountaineering", "Climbing", "Cycling", "Motorsports", "Olympic Games", "Paralympic Games",
+        "Adventure Sports", "Traditional Sports", "Board Games", "Card Games", "Esports",
+        "Sports History", "Famous Athletes", "Sports Science"
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food, Cooking & Agriculture",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIVOYAGE", "WIKTIONARY"],
+      "fields": [
+        "World Cuisines", "Nepali Cuisine", "South Asian Cuisine", "Food History", "Food Science",
+        "Cooking Techniques", "Traditional Dishes", "Ingredients", "Spices and Herbs", "Fruits",
+        "Vegetables", "Grains and Cereals", "Fermentation", "Baking", "Food Preservation",
+        "Nutrition", "Agriculture", "Organic Farming", "Crop Science", "Animal Husbandry",
+        "Aquaculture", "Permaculture", "Agricultural Technology", "Food Culture", "Famous Chefs", "Traditional Farming"
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment & Climate",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "NASA", "GBIF", "WIKTIONARY"],
+      "fields": [
+        "Climate Change", "Global Warming", "Climate Science", "Climate History", "Environmental Conservation",
+        "Renewable Energy", "Solar Energy", "Wind Energy", "Hydropower", "Geothermal Energy",
+        "Fossil Fuels", "Energy Systems", "Pollution", "Air Quality", "Water Resources",
+        "Deforestation", "Desertification", "Waste Management", "Recycling", "Sustainability",
+        "Environmental Policy", "Natural Disasters", "Floods", "Earthquakes", "Landslides",
+        "Tsunamis", "Droughts", "Extreme Weather", "Disaster Management", "Environmental History"
+      ]
+    },
+    {
+      "id": "transport",
+      "name": "Transportation & Vehicles",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Automobiles", "Electric Vehicles", "Motorcycles", "Bicycles", "Trains", "Railways",
+        "Aircraft", "Aviation", "Ships", "Submarines", "Spacecraft", "Public Transportation",
+        "Road Systems", "Bridges and Tunnels", "Transportation History", "Famous Vehicles",
+        "Automotive Engineering", "Navigation Systems", "Future Transportation", "High-Speed Rail"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education & Learning",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "History of Education", "Educational Systems", "Universities", "Famous Schools",
+        "Learning Theories", "Pedagogy", "Educational Psychology", "Open Education", "Distance Learning",
+        "Scientific Literacy", "Mathematical Literacy", "Research Methods", "Study Methods",
+        "Critical Thinking", "Information Literacy", "Famous Educators", "Educational Technology", "Open Educational Resources"
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People & Biographies",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Scientists", "Inventors", "Engineers", "Mathematicians", "Philosophers", "Writers",
+        "Poets", "Artists", "Architects", "Musicians", "Explorers", "Astronauts",
+        "Political Leaders", "Social Reformers", "Entrepreneurs", "Economists", "Athletes",
+        "Filmmakers", "Activists", "Humanitarians", "Nobel Laureates", "Historical Figures",
+        "Women in History", "Indigenous Leaders", "Nobel Prize Winners", "Pioneers and Innovators"
+      ]
+    },
+    {
+      "id": "organizations",
+      "name": "Organizations & Institutions",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Scientific Institutions", "Universities", "Research Organizations", "Space Agencies",
+        "International Organizations", "United Nations Agencies", "Nonprofit Organizations",
+        "Museums", "Libraries", "Cultural Institutions", "Technology Companies", "Historical Organizations",
+        "Government Institutions", "Humanitarian Organizations", "Environmental Organizations", "Sports Organizations"
+      ]
+    },
+    {
+      "id": "everyday",
+      "name": "Everyday Knowledge",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKTIONARY"],
+      "fields": [
+        "How Things Work", "Everyday Physics", "Everyday Chemistry", "Human Body Facts",
+        "Household Science", "Common Objects", "Everyday Technology", "Materials Around Us",
+        "Time and Calendars", "Measurement Systems", "Money and Banking Basics", "Food Science",
+        "Weather and Climate", "Optical Illusions", "Perception", "Common Misconceptions",
+        "Interesting Facts", "Practical Knowledge", "Everyday Mathematics", "Everyday Engineering"
+      ]
+    },
+    {
+      "id": "mathematical",
+      "name": "Mathematics, Logic & Puzzles",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Arithmetic", "Algebra", "Geometry", "Trigonometry", "Calculus", "Linear Algebra",
+        "Statistics", "Probability", "Number Theory", "Set Theory", "Topology", "Discrete Mathematics",
+        "Graph Theory", "Game Theory", "Mathematical Logic", "Mathematical Proofs",
+        "Famous Mathematical Problems", "Unsolved Mathematics Problems", "Paradoxes",
+        "Logic Puzzles", "Mathematical Patterns", "Recreational Mathematics", "Famous Mathematicians"
+      ]
+    },
+    {
+      "id": "exploration",
+      "name": "Exploration & Adventure",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIVOYAGE", "NASA"],
+      "fields": [
+        "Famous Explorers", "Expeditions", "Mountaineering Expeditions", "Polar Exploration",
+        "Ocean Exploration", "Cave Exploration", "Space Exploration", "Archaeological Expeditions",
+        "Lost Cities", "Unexplored Regions", "Remote Islands", "Extreme Environments",
+        "Historic Voyages", "Discovery of Continents", "Adventure History", "Scientific Expeditions"
+      ]
+    },
+    {
+      "id": "mysteries",
+      "name": "Mysteries, Curiosities & Unusual Knowledge",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "WIKIDATA", "NASA"],
+      "fields": [
+        "Historical Mysteries", "Archaeological Mysteries", "Unsolved Scientific Questions",
+        "Unusual Natural Phenomena", "Strange Animals", "Rare Geological Formations",
+        "Lost Civilizations", "Ancient Technologies", "Unusual Inventions", "Famous Paradoxes",
+        "Mathematical Mysteries", "Unexplained Historical Events", "Deep Sea Discoveries",
+        "Extreme Records", "Scientific Anomalies", "Forgotten Inventions", "Unusual Cultural Practices",
+        "Interesting Coincidences", "Unexpected Connections", "Human Achievements"
+      ]
+    },
+    {
+      "id": "mythbusters",
+      "name": "Facts, Evidence & Critical Thinking",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Scientific Misconceptions", "Historical Myths", "Common Misconceptions", "Fact Checking",
+        "Logical Fallacies", "Cognitive Biases", "Misinformation", "Media Literacy",
+        "Scientific Evidence", "Research Interpretation", "Correlation and Causation",
+        "Statistical Misinterpretations", "Myth versus Reality", "Pseudoscience", "Critical Thinking"
+      ]
+    },
+    {
+      "id": "future",
+      "name": "Future, Innovation & Emerging Ideas",
+      "isPrimary": true,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "NASA"],
+      "fields": [
+        "Future of Artificial Intelligence", "Future of Computing", "Future of Medicine",
+        "Future of Space Exploration", "Future of Energy", "Future of Transportation",
+        "Future Cities", "Emerging Technologies", "Biotechnology Innovations", "Climate Solutions",
+        "Human Enhancement", "Space Colonization", "Smart Materials", "Future of Education",
+        "Scientific Predictions", "Futurism", "Technological Ethics"
+      ]
+    },
+    {
+      "id": "anthropology",
+      "name": "Anthropology & Human Origins",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "THE_MET"],
+      "fields": [
+        "Biological Anthropology", "Cultural Anthropology", "Social Anthropology", "Linguistic Anthropology",
+        "Medical Anthropology", "Forensic Anthropology", "Archaeological Anthropology", "Evolutionary Anthropology",
+        "Cognitive Anthropology", "Economic Anthropology", "Political Anthropology", "Environmental Anthropology",
+        "Digital Anthropology", "Visual Anthropology", "Urban Anthropology", "Psychological Anthropology",
+        "Anthropology of Religion", "Anthropology of Art", "Anthropology of Food", "Anthropology of Media",
+        "Anthropology of Development", "Anthropology of Institutions", "Indigenous Studies", "Ethnography",
+        "Ethnology", "Ethnobiology", "Ethnobotany", "Ethnohistory", "Ethnomusicology", "Ethnozoology",
+        "Kinship Studies", "Human Evolution", "Human Behavioural Ecology", "Population Genetics",
+        "Paleoanthropology", "Primatology", "Cyborg Anthropology", "Gene-Culture Coevolution"
+      ]
+    },
+    {
+      "id": "archaeology",
+      "name": "Archaeology & Ancient Discoveries",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "THE_MET", "WIKIDATA"],
+      "fields": [
+        "Prehistoric Archaeology", "Historical Archaeology", "Classical Archaeology", "Biblical Archaeology",
+        "Egyptology", "Assyriology", "Near Eastern Archaeology", "Medieval Archaeology", "Industrial Archaeology",
+        "Maritime Archaeology", "Underwater Archaeology", "Aerial Archaeology", "Aviation Archaeology",
+        "Battlefield Archaeology", "Urban Archaeology", "Landscape Archaeology", "Environmental Archaeology",
+        "Experimental Archaeology", "Forensic Archaeology", "Digital Archaeology", "Computational Archaeology",
+        "Archaeogenetics", "Bioarchaeology", "Geoarchaeology", "Archaeometry", "Archaeoastronomy",
+        "Archaeoacoustics", "Archaeobotany", "Zooarchaeology", "Dendrochronology", "Radiocarbon Dating",
+        "Ancient Manuscripts", "Ancient Inscriptions", "Ancient Coins", "Ancient Artifacts",
+        "Ancient Burial Practices", "Lost Settlements", "Archaeological Discoveries", "Ancient Trade Routes",
+        "Archaeological Mysteries"
+      ]
+    },
+    {
+      "id": "formal_sciences",
+      "name": "Formal Sciences & Abstract Systems",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Formal Logic", "Mathematical Logic", "Philosophical Logic", "Computational Logic", "Type Theory",
+        "Set Theory", "Proof Theory", "Model Theory", "Formal Languages", "Automata Theory",
+        "Information Theory", "Decision Theory", "Systems Theory", "Complexity Theory", "Chaos Theory",
+        "Cybernetics", "Control Theory", "Dynamical Systems", "Operations Research", "Optimization Theory",
+        "Computational Mathematics", "Computational Geometry", "Numerical Analysis", "Formal Verification",
+        "Formal Methods", "Fuzzy Logic", "Game Theory", "Graph Theory", "Combinatorics", "Cryptography",
+        "Coding Theory", "Statistical Learning Theory", "Scientific Computing", "Simulation Theory",
+        "Network Science", "Complex Systems", "Decision Science"
+      ]
+    },
+    {
+      "id": "advanced_biology",
+      "name": "Advanced Biology & Life Sciences",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "GBIF"],
+      "fields": [
+        "Structural Biology", "Systems Biology", "Theoretical Biology", "Population Biology", "Molecular Biology",
+        "Cell Biology", "Developmental Biology", "Evolutionary Biology", "Conservation Biology", "Marine Biology",
+        "Quantum Biology", "Synthetic Biology", "Computational Biology", "Biophysics", "Biochemistry",
+        "Biogeochemistry", "Bioinformatics", "Biostatistics", "Biotechnology", "Toxicology", "Virology",
+        "Molecular Virology", "Parasitology", "Immunobiology", "Chronobiology", "Astrobiology", "Xenobiology",
+        "Sociobiology", "Ethology", "Animal Communication", "Animal Cognition", "Animal Behaviour",
+        "Animal Taxonomy", "Systematics", "Phylogenetics", "Biodiversity Research", "Microbial Ecology",
+        "Microbial Genetics", "Population Ecology"
+      ]
+    },
+    {
+      "id": "zoological_specialties",
+      "name": "Zoology & Animal Research",
+      "isPrimary": false,
+      "preferredSources": ["GBIF", "WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "Entomology", "Ornithology", "Herpetology", "Ichthyology", "Mammalogy", "Primatology", "Arachnology",
+        "Malacology", "Carcinology", "Cetology", "Apiology", "Myrmecology", "Oology", "Helminthology",
+        "Nematology", "Batrachology", "Cnidariology", "Conchology", "Limacology", "Teuthology",
+        "Myriapodology", "Ethnozoology", "Neuroethology", "Zoosemiotics", "Animal Taxonomy",
+        "Animal Physiology", "Animal Anatomy", "Animal Genetics", "Animal Migration", "Animal Intelligence",
+        "Wildlife Behaviour", "Forensic Entomology", "Invertebrate Zoology", "Marine Zoology"
+      ]
+    },
+    {
+      "id": "advanced_geography",
+      "name": "Advanced Geography & Geospatial Science",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "NASA", "WIKIVOYAGE"],
+      "fields": [
+        "Biogeography", "Climatology", "Paleoclimatology", "Coastal Geography", "Environmental Geography",
+        "Geomorphology", "Geodesy", "Geophysics", "Geochemistry", "Geomatics", "Glaciology",
+        "Hydrography", "Hydrology", "Limnology", "Lithology", "Mineralogy", "Petrology",
+        "Paleogeography", "Soil Geography", "Quaternary Science", "Physical Geography", "Human Geography",
+        "Behavioural Geography", "Cognitive Geography", "Cultural Geography", "Economic Geography",
+        "Historical Geography", "Health Geography", "Military Geography", "Population Geography",
+        "Religion Geography", "Strategic Geography", "Time Geography", "Tourism Geography",
+        "Urban Geography", "Rural Geography", "Transport Geography", "Cartography",
+        "Celestial Cartography", "Planetary Cartography", "Topography", "Remote Sensing",
+        "Geographic Information Systems", "Geospatial Analysis", "Navigation Science"
+      ]
+    },
+    {
+      "id": "advanced_psychology",
+      "name": "Advanced Psychology & Behavioural Research",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Abnormal Psychology", "Applied Psychology", "Clinical Psychology", "Community Psychology",
+        "Comparative Psychology", "Conservation Psychology", "Consumer Psychology", "Counselling Psychology",
+        "Criminal Psychology", "Forensic Psychology", "Cultural Psychology", "Differential Psychology",
+        "Ecological Psychology", "Experimental Psychology", "Family Psychology", "Group Psychology",
+        "Humanistic Psychology", "Indigenous Psychology", "Legal Psychology", "Mathematical Psychology",
+        "Media Psychology", "Military Psychology", "Music Psychology", "Occupational Psychology",
+        "Organizational Psychology", "Pediatric Psychology", "Political Psychology", "Positive Psychology",
+        "Psychometrics", "Psychophysics", "Quantitative Psychology", "Rehabilitation Psychology",
+        "Sport Psychology", "Traffic Psychology", "Transpersonal Psychology", "Travel Psychology",
+        "Psychobiology", "Psychoanalysis", "Psychopathology", "Problem Solving", "Psychological Assessment",
+        "Cognitive Biases", "Behavioural Economics", "Decision Making Research"
+      ]
+    },
+    {
+      "id": "advanced_sociology",
+      "name": "Sociology & Social Research",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Analytical Sociology", "Applied Sociology", "Architectural Sociology", "Computational Sociology",
+        "Cultural Sociology", "Economic Sociology", "Environmental Sociology", "Historical Sociology",
+        "Industrial Sociology", "Political Sociology", "Public Sociology", "Rural Sociology",
+        "Urban Sociology", "Visual Sociology", "Digital Sociology", "Medical Sociology",
+        "Sociology of Agriculture", "Sociology of Art", "Sociology of Childhood", "Sociology of Conflict",
+        "Sociology of Culture", "Sociology of Disasters", "Sociology of Education", "Sociology of Emotions",
+        "Sociology of Family", "Sociology of Gender", "Sociology of Globalization", "Sociology of Health",
+        "Sociology of Immigration", "Sociology of Knowledge", "Sociology of Language", "Sociology of Law",
+        "Sociology of Leisure", "Sociology of Literature", "Sociology of Markets", "Sociology of Media",
+        "Sociology of Music", "Sociology of Organizations", "Sociology of Religion", "Sociology of Risk",
+        "Sociology of Science", "Sociology of Technology", "Sociology of Tourism", "Sociology of Work",
+        "Social Stratification", "Social Capital", "Social Conflict Theory", "Social Control",
+        "Social Transformation", "Social Theory", "Victimology", "Leisure Studies"
+      ]
+    },
+    {
+      "id": "advanced_economics",
+      "name": "Specialized Economics & Economic Systems",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Agricultural Economics", "Anarchist Economics", "Applied Economics", "Bioeconomics",
+        "Complexity Economics", "Computational Economics", "Consumer Economics", "Digital Economics",
+        "Ecological Economics", "Econometrics", "Education Economics", "Energy Economics",
+        "Entrepreneurial Economics", "Environmental Economics", "Evolutionary Economics",
+        "Experimental Economics", "Feminist Economics", "Family Economics", "Financial Econometrics",
+        "Financial Economics", "Green Economics", "Growth Economics", "Industrial Organization",
+        "Information Economics", "Institutional Economics", "Islamic Economics", "Labour Economics",
+        "Health Economics", "Law and Economics", "Managerial Economics", "Marxian Economics",
+        "Mathematical Economics", "Monetary Economics", "Neuroeconomics", "Participatory Economics",
+        "Political Economy", "Public Choice Theory", "Public Finance", "Real Estate Economics",
+        "Resource Economics", "Social Choice Theory", "Socioeconomics", "Transport Economics",
+        "Welfare Economics", "Development Economics", "Economic Geography", "Economic Sociology",
+        "Economic History", "Knowledge Economy"
+      ]
+    },
+    {
+      "id": "business_management",
+      "name": "Business, Management & Organizations",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Business Administration", "Business Analysis", "Business Ethics", "Corporate Governance",
+        "E-Business", "Decision Science", "Financial Management", "Human Resource Management",
+        "Industrial Relations", "Labour Relations", "Collective Bargaining", "Organizational Studies",
+        "Management Information Systems", "Health Informatics", "Business Informatics", "International Trade",
+        "Operations Management", "Operations Research", "Procurement", "Purchasing Management",
+        "Risk Management", "Insurance Studies", "Strategic Management", "Supply Chain Management",
+        "Logistics Management", "Project Management", "Quality Management", "Innovation Management",
+        "Knowledge Management", "Systems Management", "Decision Making", "Corporate Strategy",
+        "Business History", "Social Entrepreneurship", "Nonprofit Management"
+      ]
+    },
+    {
+      "id": "public_administration",
+      "name": "Public Administration & Civil Services",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Civil Service", "Government Administration", "Public Management", "Public Policy Analysis",
+        "Public Policy Studies", "Policy Evaluation", "Regulation", "Governmental Affairs",
+        "International Affairs", "Foreign Service", "Diplomatic Administration", "Local Governance",
+        "Nonprofit Administration", "NGO Administration", "Public Finance Administration",
+        "Administrative Law", "Government Accountability", "Public Sector Innovation",
+        "Public Service", "Public Safety", "Emergency Administration", "Disaster Governance",
+        "Urban Governance", "Public Sector Ethics", "Government Information Systems"
+      ]
+    },
+    {
+      "id": "public_policy",
+      "name": "Public Policy & Policy Research",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Agricultural Policy", "Commercial Policy", "Cultural Policy", "Domestic Policy",
+        "Drug Policy", "Economic Policy", "Fiscal Policy", "Industrial Policy", "Investment Policy",
+        "Monetary Policy", "Tax Policy", "Education Policy", "Energy Policy", "Nuclear Energy Policy",
+        "Renewable Energy Policy", "Environmental Policy", "Food Policy", "Foreign Policy",
+        "Health Policy", "Pharmaceutical Policy", "Vaccination Policy", "Housing Policy",
+        "Immigration Policy", "Knowledge Policy", "Language Policy", "Military Policy",
+        "Science Policy", "Climate Policy", "Space Policy", "Technology Policy", "Security Policy",
+        "Social Policy", "Public Policy by Country", "Policy Research", "Policy Analysis",
+        "Policy Design", "Policy Implementation"
+      ]
+    },
+    {
+      "id": "criminal_justice",
+      "name": "Criminal Justice, Security & Forensics",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Criminal Justice", "Criminology", "Forensic Science", "Forensic Biology", "Forensic Chemistry",
+        "Forensic Anthropology", "Forensic Entomology", "Forensic Psychology", "Forensic Archaeology",
+        "Forensic Medicine", "Police Science", "Law Enforcement", "Criminal Investigation",
+        "Criminal Procedure", "Corrections", "Prison Systems", "Penology", "Victimology",
+        "Juvenile Justice", "Cybercrime", "Digital Forensics", "Crime Scene Investigation",
+        "Evidence Science", "Security Studies", "Intelligence Studies", "Border Security",
+        "National Security", "Public Safety", "Community Policing", "Restorative Justice",
+        "Comparative Criminal Justice"
+      ]
+    },
+    {
+      "id": "disaster_management",
+      "name": "Disaster Science & Emergency Management",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "NASA", "OPENALEX"],
+      "fields": [
+        "Disaster Research", "Disaster Response", "Emergency Management", "Emergency Services",
+        "Emergency Medicine", "Disaster Risk Reduction", "Disaster Preparedness", "Disaster Recovery",
+        "Humanitarian Response", "Crisis Management", "Search and Rescue", "Fire Safety",
+        "Structural Fire Protection", "Fire Ecology", "Wildfire Management", "Flood Management",
+        "Earthquake Preparedness", "Landslide Risk", "Avalanche Science", "Tsunami Preparedness",
+        "Community Resilience", "Humanitarian Logistics", "Emergency Communication", "Disaster Mapping",
+        "Early Warning Systems", "Climate Adaptation", "Post-disaster Reconstruction"
+      ]
+    },
+    {
+      "id": "social_work",
+      "name": "Social Work & Human Services",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Child Welfare", "Community Practice", "Community Organizing", "Human Services", "Gerontology",
+        "Medical Social Work", "Mental Health Social Work", "School Social Work", "Family Social Work",
+        "Child Protection", "Youth Development", "Community Development", "Social Rehabilitation",
+        "Disability Support", "Elderly Care", "Poverty Alleviation", "Refugee Support",
+        "Humanitarian Social Work", "Correctional Social Work", "Public Welfare", "Social Care Systems",
+        "Social Work Research"
+      ]
+    },
+    {
+      "id": "advanced_medicine",
+      "name": "Medical Specialties & Clinical Sciences",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Audiology", "Clinical Laboratory Science", "Clinical Pathology", "Clinical Biochemistry",
+        "Cytogenetics", "Hematology", "Cytology", "Histology", "Haemostasiology",
+        "Clinical Immunology", "Clinical Microbiology", "Molecular Genetics", "Parasitology",
+        "Clinical Physiology", "Dentistry", "Dental Hygiene", "Dental Surgery", "Endodontics",
+        "Implantology", "Oral and Maxillofacial Surgery", "Orthodontics", "Periodontics",
+        "Prosthodontics", "Dermatology", "Emergency Medicine", "Geriatrics", "Gynaecology",
+        "Global Health", "Health Informatics", "Clinical Informatics", "Intensive Care Medicine",
+        "Internal Medicine", "Cardiac Electrophysiology", "Interventional Cardiology", "Endocrinology",
+        "Nephrology", "Pulmonology", "Rheumatology", "Ophthalmology", "Otolaryngology",
+        "Orthopedics", "Radiology", "Nuclear Medicine", "Pathology", "Pediatrics", "Psychiatry",
+        "Anesthesiology", "Oncology", "Rehabilitation Medicine", "Palliative Medicine", "Sports Medicine",
+        "Tropical Medicine", "Occupational Medicine", "Preventive Medicine", "Nursing Science",
+        "Mortuary Science", "Medical Ethics"
+      ]
+    },
+    {
+      "id": "information_science",
+      "name": "Information Science, Libraries & Archives",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKIDATA"],
+      "fields": [
+        "Library Science", "Information Science", "Information Architecture", "Information Retrieval",
+        "Information Organization", "Knowledge Organization", "Knowledge Engineering", "Knowledge Management",
+        "Archival Science", "Archivism", "Bibliography", "Bibliometrics", "Cataloguing",
+        "Classification Systems", "Library Classification", "Scientific Classification", "Taxonomy",
+        "Database Management", "Data Modelling", "Data Storage", "Digital Preservation",
+        "Digital Archiving", "Records Management", "Museum Studies", "Museology", "Museum Education",
+        "Museum Administration", "Collection Management", "Cultural Heritage Conservation",
+        "Object Conservation", "Film Preservation", "Manuscript Preservation", "Historical Preservation",
+        "Document Preservation", "Library History", "Library Systems", "Reference Services",
+        "Interlibrary Loans", "Information Literacy", "Research Methods", "Citation Analysis",
+        "Scientific Publishing", "Academic Databases", "Digital Libraries"
+      ]
+    },
+    {
+      "id": "communication_media",
+      "name": "Communication, Media & Information Studies",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "WIKTIONARY"],
+      "fields": [
+        "Communication Studies", "Mass Communication", "Intercultural Communication",
+        "Organizational Communication", "Environmental Communication", "Animal Communication",
+        "Nonverbal Communication", "Political Communication", "Science Communication",
+        "Technical Communication", "Speech Communication", "Public Relations", "Advertising Studies",
+        "Communication Design", "Information Theory", "Discourse Analysis", "Media Studies",
+        "Digital Media", "Electronic Media", "Popular Culture Studies", "Propaganda Studies",
+        "Journalism Studies", "Broadcasting", "Internet Studies", "Internet Culture", "Fan Studies",
+        "Narratology", "Conspiracy Theory Research", "Misinformation Studies", "Media Literacy",
+        "Communication Technology"
+      ]
+    },
+    {
+      "id": "performing_arts",
+      "name": "Performing Arts & Theatre",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "THE_MET", "WIKTIONARY"],
+      "fields": [
+        "Acting", "Theatre Direction", "Dramaturgy", "Playwriting", "Theatre History",
+        "Musical Theatre", "Puppetry", "Scenography", "Stage Design", "Stage Management",
+        "Choreography", "Dance Notation", "Ethnochoreology", "Dance History", "Contemporary Dance",
+        "Classical Dance", "Folk Dance", "Performance Art", "Public Speaking", "Oral Performance",
+        "Spoken Word", "Performance Poetry", "Storytelling", "Ventriloquism", "Improvisational Theatre",
+        "Circus Arts", "Opera", "Conducting", "Choral Conducting", "Orchestral Conducting",
+        "Music Composition", "Musicology", "Historical Musicology", "Systematic Musicology",
+        "Organology", "Music Recording"
+      ]
+    },
+    {
+      "id": "crafts_fashion",
+      "name": "Crafts, Fashion & Applied Arts",
+      "isPrimary": false,
+      "preferredSources": ["THE_MET", "WIKIPEDIA", "WIKTIONARY"],
+      "fields": [
+        "Calligraphy", "Decorative Arts", "Fashion Design", "Textile Arts", "Paper Craft",
+        "Woodworking", "Metalworking", "Pottery", "Ceramics", "Glass Art", "Jewellery Design",
+        "Traditional Crafts", "Graphic Design", "Typography", "Industrial Design", "Product Design",
+        "Furniture Design", "Textile Design", "Costume Design", "Fashion History",
+        "Fashion Technology", "Traditional Weaving", "Embroidery", "Carving", "Bookbinding",
+        "Printmaking", "Craft History", "Heritage Craft Conservation"
+      ]
+    },
+    {
+      "id": "culinary_arts",
+      "name": "Culinary Arts & Food Culture",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "WIKIVOYAGE", "WIKTIONARY"],
+      "fields": [
+        "Culinary Techniques", "Food Presentation", "Food Photography", "Gastronomy",
+        "Food Anthropology", "Food History", "Food Chemistry", "Food Microbiology",
+        "Food Engineering", "Food Preservation", "Food Fermentation", "Baking Science",
+        "Pastry Arts", "Gourmet Cuisine", "Restaurant Culture", "Traditional Cooking",
+        "World Food Traditions", "Food Sustainability", "Food Safety", "Food Technology"
+      ]
+    },
+    {
+      "id": "advanced_engineering",
+      "name": "Specialized Engineering & Technology",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Bioengineering", "Biochemical Engineering", "Biomolecular Engineering", "Bionics",
+        "Catalysis Engineering", "Molecular Engineering", "Polymer Engineering", "Process Design",
+        "Process Engineering", "Reaction Engineering", "Transport Phenomena", "Nuclear Engineering",
+        "Food Engineering", "Coastal Engineering", "Earthquake Engineering", "Ecological Engineering",
+        "Geotechnical Engineering", "Engineering Geology", "Structural Mechanics",
+        "Surveying Engineering", "Construction Engineering", "Infrastructure Engineering",
+        "Control Systems Engineering", "Instrumentation Engineering", "Power Engineering",
+        "Engineering Physics", "Photonics", "Telecommunications Engineering", "Ceramic Engineering",
+        "Crystallography", "Nanomaterials", "Physical Metallurgy", "Corrosion Engineering",
+        "Acoustical Engineering", "Continuum Mechanics", "Fluid Mechanics", "Heat Transfer",
+        "Mass Transfer", "Manufacturing Engineering", "Marine Engineering", "Ocean Engineering",
+        "Optical Engineering", "Thermal Engineering", "Biomechanical Engineering",
+        "Neural Engineering", "Microbotics", "Systems Engineering", "Mechatronics", "Engineering Design"
+      ]
+    },
+    {
+      "id": "education_research",
+      "name": "Educational Research & Academic Studies",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX"],
+      "fields": [
+        "Educational Leadership", "Educational Philosophy", "Educational Psychology",
+        "Educational Technology", "Instructional Design", "Instructional Simulation",
+        "Distance Education", "Outdoor Education", "Peace Education", "Music Education",
+        "Nursing Education", "Physics Education", "Science Education", "Mathematics Education",
+        "Religious Education", "Special Education", "Vocational Education", "Physical Education",
+        "Technology Education", "Reading Education", "Language Education", "Sex Education",
+        "Curriculum Studies", "Academic Genealogy", "Higher Education Research",
+        "Interdisciplinary Studies", "Transdisciplinary Research", "Research Methodology",
+        "Research Ethics", "Scientific Publishing", "Academic History"
+      ]
+    },
+    {
+      "id": "area_studies",
+      "name": "World Regions & Area Studies",
+      "isPrimary": false,
+      "preferredSources": ["WIKIVOYAGE", "WIKIPEDIA", "WIKIDATA"],
+      "fields": [
+        "African Studies", "American Studies", "Asian Studies", "South Asian Studies",
+        "Central Asian Studies", "East Asian Studies", "Southeast Asian Studies",
+        "European Studies", "Middle Eastern Studies", "Latin American Studies",
+        "North American Studies", "Pacific Studies", "Arctic Studies", "Antarctic Studies",
+        "Indology", "Sinology", "Japan Studies", "Korean Studies", "Iranian Studies",
+        "Tibetan Studies", "Nepal Studies", "Himalayan Studies", "Balkan Studies",
+        "African History", "Indigenous Studies", "Diaspora Studies", "Colonial Studies",
+        "Postcolonial Studies", "Regional Languages", "Regional Cultures", "Comparative Area Studies"
+      ]
+    },
+    {
+      "id": "transport_logistics",
+      "name": "Transportation, Logistics & Maritime Studies",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "WIKIVOYAGE"],
+      "fields": [
+        "Highway Safety", "Transportation Planning", "Intermodal Transportation", "Transport Economics",
+        "Transport Geography", "Logistics", "Supply Chain Logistics", "Marine Transportation",
+        "Port Management", "Seafaring", "Mass Transit", "Railway Systems", "Aviation Management",
+        "Navigation", "Traffic Engineering", "Urban Mobility", "Public Transport Systems",
+        "Freight Transportation", "Maritime History", "Travel Studies", "Transportation Safety",
+        "Infrastructure Planning", "Operations Research"
+      ]
+    },
+    {
+      "id": "futures_studies",
+      "name": "Futures Studies & Futurology",
+      "isPrimary": false,
+      "preferredSources": ["WIKIPEDIA", "OPENALEX", "NASA"],
+      "fields": [
+        "Futurology", "Futures Research", "Strategic Foresight", "Future Scenarios",
+        "Future of Cities", "Future of Education", "Future of Work", "Future of Medicine",
+        "Future of Transportation", "Future of Energy", "Future of Computing",
+        "Future of Space Exploration", "Future of Society", "Future of Climate",
+        "Emerging Civilizations", "Technological Forecasting", "Societal Forecasting",
+        "Speculative Design", "Long-term Thinking", "Existential Risk Studies"
+      ]
+    }
+  ]
+}

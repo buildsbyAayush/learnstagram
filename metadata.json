@@ -1,0 +1,8 @@
+{
+  "name": "Learnstagram",
+  "description": "Vertical swipe knowledge discovery app uniting Wikipedia, Wikidata, Wikivoyage, NASA, The Met, OpenAlex, and GBIF with personalized feeds and daily insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

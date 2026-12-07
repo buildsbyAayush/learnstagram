@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Learnstagram</string>
+    <string name="feed_title">Learnstagram</string>
+    <string name="serendipity_mode_on">Serendipity</string>
+    <string name="serendipity_mode_off">For You</string>
+    <string name="toggle_theme_desc">Toggle light or dark theme</string>
+    <string name="open_settings_desc">Open discovery settings and insights</string>
+    <string name="toggle_serendipity_desc">Toggle serendipity random discovery mode</string>
+    <string name="dislike_desc">Show fewer topics like this</string>
+    <string name="like_desc">Like and learn more like this</string>
+    <string name="read_more">Read more</string>
+    <string name="read_more_desc">Fetch full summary and open original source</string>
+    <string name="open_original_source">Open Original Article</string>
+    <string name="word_lookup_hint">Long-press any word in the summary to jump to a card about it</string>
+    <string name="settings_title">Discovery &amp; Insights</string>
+    <string name="back_desc">Back to feed</string>
+    <string name="insights_title">Time Spent Learning</string>
+    <string name="daily_view">Daily</string>
+    <string name="weekly_view">Weekly</string>
+    <string name="interests_title">Your Interests</string>
+    <string name="categories_title">Knowledge Sources &amp; Fields</string>
+    <string name="country_title">Local Discovery Country</string>
+    <string name="age_category_title">Reading Depth &amp; Age Mode</string>
+    <string name="clear_cache_title">Ephemeral Cache</string>
+    <string name="clear_cache_desc">Fetched images and text are automatically purged after scrolling past 20 posts.</string>
+    <string name="clear_now">Purge Cache Now</string>
+    <string name="loading_knowledge">Curating your knowledge reel…</string>
+    <string name="word_jump_loading">Finding card nearest to \"%1$s\"…</string>
+    <string name="error_feed">Could not reach knowledge repositories. Check your connection and retry.</string>
+    <string name="retry">Retry</string>
+</resources>
