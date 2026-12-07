@@ -1,4 +1,4 @@
-&#x20;\<p align="center">   \<img src="icon.svg" width="110" alt="Learnstagram logo"/> \</p>
+&#x20;\<p align="center">   \<img src="FigmaDesign/icon.svg" width="110" alt="Learnstagram logo"/> \</p>
 
 \<h1 align="center">Learnstagram\</h1>
 
